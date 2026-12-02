@@ -2,6 +2,7 @@
 
 ## 🏆 Badges
 - [HTB Academy – Introduction to Reverse Engineering](https://academy.hackthebox.com/achievement/2999529/406) — covered static/dynamic analysis, disassembly with Ghidra, and reversing native and .NET binaries.
+- [HTB Academy – Reverse Engineering 2](https://academy.hackthebox.com/achievement/2999529/427) — continued reversing coursework building on the intro module.
 
 <!--
 **CalvinMbaula/CalvinMbaula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
